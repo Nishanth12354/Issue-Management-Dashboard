@@ -78,3 +78,15 @@ The repository also includes `netlify.toml` and `npm run build:netlify`. Netlify
 - `public/` — static assets
 - `screenshots/` — product captures
 - `tests/` — automated checks
+
+## Screenshots
+
+<img width="1470" height="689" alt="image" src="https://github.com/user-attachments/assets/1d2f88dd-c117-4f28-8671-c0d797330197" />
+
+<img width="1418" height="280" alt="image" src="https://github.com/user-attachments/assets/fe09829b-728d-4d0f-97ea-16dfd2f30269" />
+
+<img width="1470" height="797" alt="image" src="https://github.com/user-attachments/assets/5763fedf-4961-49b9-8f14-5714b4264656" />
+
+<img width="1470" height="794" alt="image" src="https://github.com/user-attachments/assets/005a523c-888d-4da5-b313-60113f3424d9" />
+
+<img width="1470" height="799" alt="image" src="https://github.com/user-attachments/assets/3edf19ed-9fa5-4fec-b6e5-0711bf27ea9f" />
