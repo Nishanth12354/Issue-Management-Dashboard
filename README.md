@@ -1,6 +1,8 @@
-# Issueflow
+# Issue Management Dashboard
 
 Issueflow is a production-style issue management workspace that adapts to each user. New accounts begin with guided setup rather than a prefilled demo, and every dashboard metric, project card, team workload, activity item, and Kanban issue comes from information entered by that workspace owner.
+
+🌐 **Live Demo:** https://issuemanagedash.netlify.app/
 
 ## Visual direction
 
