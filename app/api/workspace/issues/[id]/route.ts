@@ -1,0 +1,3 @@
+import {env} from "cloudflare:workers";import {getWorkspaceUserId} from "../../../../auth";
+const allowed=new Set(["Backlog","In Progress","In Review","Completed"]);
+export async function PUT(request:Request,{params}:{params:Promise<{id:string}>}){try{const b=await request.json() as {status?:string};if(!b.status||!allowed.has(b.status))return Response.json({error:"Invalid issue status"},{status:400});const workspace=await getWorkspaceUserId(),{id}=await params;await env.DB.prepare("UPDATE workspace_issues SET status=?,updated_at=? WHERE id=? AND workspace_id=?").bind(b.status,new Date().toISOString(),id,workspace).run();return Response.json({ok:true})}catch{return Response.json({error:"Issue could not be updated"},{status:500})}}
